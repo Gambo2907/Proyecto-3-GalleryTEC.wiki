@@ -1,0 +1,1 @@
+Implementar una aplicación desktop que permite el almacenamiento de galerías de imágenes para múltiples usuarios, con la posibilidad de reponerse a fallos y aplicando algoritmos de compresión. 
