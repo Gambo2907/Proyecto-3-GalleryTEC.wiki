@@ -1,0 +1,1 @@
+Aquí se mostrará el diagrama de clases del proyecto.
