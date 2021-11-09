@@ -1,0 +1,1 @@
+Aquí se mostrarán las estructuras de datos desarrolladas en el proyecto.
