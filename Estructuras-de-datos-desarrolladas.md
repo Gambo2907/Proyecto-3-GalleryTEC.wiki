@@ -1,6 +1,7 @@
 ## Listas
 
 Las listas se utilizan en este proyecto para el manejo del guardado de imágenes en el RAID, guardando los arreglos de los bytesimages y el bloque de paridad.
+
 Imagen del código
 
 ## Arreglos
