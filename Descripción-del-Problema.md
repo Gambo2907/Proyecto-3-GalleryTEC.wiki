@@ -11,3 +11,5 @@ La aplicación debe tener las siguientes ventanas:
 * Seleccionar imágenes.
 
 * Visualizar imágenes.
+
+Las imágenes deben ser guardadas en un arreglo de discos que trabaje como un RAID 5, además cada imagen debe tener asociada una metadata que va a ser guardada en una base de datos (MongoDB).
