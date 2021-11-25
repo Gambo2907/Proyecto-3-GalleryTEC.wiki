@@ -8,4 +8,4 @@ Esta técnica se utiliza para mostrar la imagen que selecciona el cliente aunque
 
 ## mongodbHandler()
 
-Este algoritmo se utiliza para manejar los datos de la metadata en la base de datos, para así poder editar dicha información y guardar la metadata con su respectiva imagen asociada y el usuario al que es dueño dicha información.
+Este algoritmo se utiliza para manejar los datos del usuario que está utilizando el programa en la base de datos, para así poder editar información y guardar la metadata con su respectiva imagen asociada y el usuario al que es dueño dicha información.
