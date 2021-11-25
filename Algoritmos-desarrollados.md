@@ -5,3 +5,7 @@ El Huffman Code se utiliza en el proyecto para la compresión de archivos que se
 ## XOR
 
 Esta técnica se utiliza para mostrar la imagen que selecciona el cliente aunque uno de los arreglos de disco se haya perdido o eliminado. Esto ayuda a no perder información aunque hayan discos que no funcionen en el programa. 
+
+## mongodbHandler()
+
+Este algoritmo se utiliza para manejar los datos de la metadata en la base de datos, para así poder editar dicha información y guardar la metadata con su respectiva imagen asociada y el usuario al que es dueño dicha información.
