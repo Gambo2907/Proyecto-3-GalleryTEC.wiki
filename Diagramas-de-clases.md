@@ -1,1 +1,1 @@
-Aquí se mostrará el diagrama de clases del proyecto.
+![Diagrama](https://github.com/Gambo2907/Proyecto-3-GalleryTEC/blob/main/Wiki/Proyecto%203.png)
